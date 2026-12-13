@@ -111,40 +111,6 @@ Retail folder; it's overwritten every time the game starts.
 - Compatible with [MKXHook](https://github.com/ermaccer/MKXHook): either project's
   `dinput8.dll` loads both.
 
-## How it works
-
-The game ships with its debug symbols (`MK10.pdb`), which name its internal
-functions. MKX Access hooks the functions that put text on screen
-(`UITextItem::setText`, `Scaleform::GFx::Value::SetText` and friends) and the ones
-that move menu focus (`UIFocusElementWidget::GainFocus`, the grid cursor, and the
-"GainFocus" animation every menu plays). Each text label has a path such as
-`_root.mainMenuShift.mainMenu.menuLines.lineItem2.menuItem.centerJust.text`. When
-focus moves, the mod finds the labels belonging to the focused item, adds any text
-that changed with it (descriptions, frame data), turns button codes like
-`[Down][Away][FK]` into words, and sends the result to the screen reader.
-
-`src/dinput8.c` is a small loader that forwards DirectInput to Windows and loads
-every `.asi` file next to it.
-
-## Building
-
-Needs clang and lld (LLVM 18 works). No Windows SDK is required:
-
-```
-./build.sh
-```
-
-`test/harness.c` replays an `MKXAccess.log` through the speech logic on
-Linux/macOS, so changes can be checked without running the game:
-
-```
-clang -fshort-wchar -w -O1 -o test/harness test/harness.c
-./test/harness MKXAccess.log
-```
-
-`tools/repack_msf.py` rewrites `MK10.pdb` with a 4 KB block size so
-`llvm-pdbutil` can read it.
-
 ## Credits
 
 - Made by TBlaze.
