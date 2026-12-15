@@ -24,8 +24,8 @@ It reads the story mode subtitles aloud as each line comes up (with the game's
 Subtitles option on), and its fight sounds go quiet while a cutscene plays.
 
 It describes story mode: in the cutscenes it says what happens on screen, in all
-twelve chapters, and announces each new chapter (Story descriptions in the
-accessibility menu turns it on or off).
+twelve chapters, and announces each new chapter, with the game's subtitles on or
+off (Story descriptions in the accessibility menu turns it on or off).
 
 On character select and in the Kollection it describes what each fighter and
 costume looks like: automatically after 3 seconds, on a key press only (Shift+F6,
@@ -36,17 +36,25 @@ It can speak Spanish: Mod language in the accessibility menu chooses automatic
 (follows the game's language in Steam), English or Español. The installer, the
 feedback window and the readme (LEEME.txt) come in Spanish too.
 
+Move lists can say the attack buttons as words, numbers 1 to 4, Xbox buttons or
+PlayStation buttons, and the directions as back and forward or as left and right
+from the way your fighter faces (accessibility menu, Reading and move list).
+
+The accessibility menu is in categories: General, Reading and move list, Fight
+sounds, and About the mod. A or Enter opens one, B or Escape goes back, and LB and
+RB (Page Up and Page Down) jump from group to group.
+
 In practice mode it reads frame data: each move's full frame data in the move list,
 and after each of your attacks the measured start-up and advantage on hit or block
 ("start-up 11, plus 24 on hit"), detailed or plus and minus only.
 
-Status: version 1.1.2. Feedback is very welcome; see
+Status: version 1.1.3. Feedback is very welcome; see
 [Reporting problems](#reporting-problems).
 
 ## Install
 
 1. Download **[MKXAccess.zip](https://github.com/ItsTBlaze/MKX-accessibility/raw/main/download/MKXAccess.zip)**.
-   This link always gets the newest version (currently 1.1.2).
+   This link always gets the newest version (currently 1.1.3).
 2. Unzip it, and make sure Mortal Kombat X is closed.
 3. Open the unzipped MKXAccess folder and run **Install** (at the top; everything
    else is in the Mod files folder). It finds the game on its own, asks you to paste
@@ -95,7 +103,8 @@ fight sounds were made by TBlaze.
 ## Reporting problems
 
 Choose **Send feedback** in the accessibility menu, or press Shift+F9 in the game. Pick
-a category, say what happened, and press Enter; your version, settings and log go
+a category, say what happened (Enter makes a new line), and press Send or
+Control+Enter; your version, settings and log go
 along. Ctrl+F9 marks the moment something goes wrong. After a crash, run
 **MKXAccess Feedback** in the Retail folder before playing again.
 
